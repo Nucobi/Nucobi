@@ -1,16 +1,13 @@
-## Hi there 👋
+## Nucobi
+Hello! 👋
 
-<!--
-**Nucobi/Nucobi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### Education
+- KAIST 23 (2023\~)
+- JSHS 23 (2021\~2022)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Stats
+<div style="display:flex; justify-content:center; align-items:center;">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nucobi&layout=donut&theme=radical">
+</div>
